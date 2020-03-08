@@ -1,4 +1,4 @@
-# Exploratory data analysis (EDA)
+## Exploratory data analysis (EDA)
 The process of organizing, plotting, and
 summarizing a data set
 
@@ -9,4 +9,4 @@ foundation stone.”
  
 Binning bias - The same data may be interpreted differently depending on choice of bins
 
-## Empirical cumulative distribution function (ECDF)
+### Empirical cumulative distribution function (ECDF)
